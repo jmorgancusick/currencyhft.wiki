@@ -1,1 +1,5 @@
-#Welcome to the currency high-frequency trading wiki!
+# Currency High-Frequency Trading Wiki
+
+## Quick Links
+
+* Accessing the [Server](Accessing Currency Server)
