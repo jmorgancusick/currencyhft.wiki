@@ -2,4 +2,4 @@
 
 ## Quick Links
 
-* How to access the [Server](Accessing Currency Server)
+* How to access the [server](Accessing Currency Server)
