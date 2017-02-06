@@ -1,4 +1,4 @@
-1. [Connect to the server](Accessing Currency Server)
+1. [Connect to the server](Connect to Currency Server)
 
 2. [Stop Server](Restarting the Server) (Steps 2, 3 and 5)
 
