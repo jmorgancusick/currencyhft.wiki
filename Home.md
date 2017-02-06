@@ -4,7 +4,7 @@
 
 | Title | Description |
 | ----- | ----------- |
-| [Accessing Currency Server](Accessing Currency Server) | How to ssh into the server |
-| [Setting up Local Server](Setting up Local Server) | How to setup your own virtual machine with a local server copy |
-| [Updating Server Repo](Updating Server Repo) | How to pull git repo from server|
-| [Restarting the Server](Restarting the Server) | How to restart the server in the tmux session |
+| [Connect to Currency Server](Connect to Currency Server) | How to ssh into the server |
+| [Setup Local Server](Setup Local Server) | How to setup your own virtual machine with a local server copy |
+| [Update Server Repo](Update Server Repo) | How to pull git repo from server|
+| [Restart the Server](Restart the Server) | How to restart the server in the tmux session |
