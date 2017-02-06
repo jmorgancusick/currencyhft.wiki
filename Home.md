@@ -2,4 +2,6 @@
 
 ## Quick Links
 
-* How to access the [server](Accessing Currency Server)
+| Title | Description |
+| ----- | ----------- |
+| [Accessing Currency Server](Accessing Currency Server) | How to ssh into the server |
