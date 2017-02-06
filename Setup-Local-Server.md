@@ -28,7 +28,7 @@
 
 8. Walk through ubuntu installation
 
-9. Install VirtualBox [Ubuntu Guest Additions](http://askubuntu.com/questions/2 [2743/how-do-i-install-guest-additions-in-a-virtualbox-vm)
+9. Install VirtualBox [Ubuntu Guest Additions](https://virtualboxes.org/doc/installing-guest-additions-on-ubuntu/)
 
    Gives access to full screen, shared clipboard, etc.
 
