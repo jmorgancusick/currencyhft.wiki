@@ -24,10 +24,12 @@
 
 1. Download [Git](https://git-scm.com/downloads)
 
+2. Open Git Bash
 
+3. `ssh sdd@128.113.16.10`
+
+4. Enter the given password (see slack)
 
 ## Note: 
 
-If prompted: "The authenticity of host ... can't be established. Are you sure you want to continue connecting?" 
-
-Select or type "yes"
+If prompted: "The authenticity of host ... can't be established. Are you sure you want to continue connecting?" Select or type **yes**
