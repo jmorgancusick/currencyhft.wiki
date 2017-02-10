@@ -14,4 +14,4 @@ Application live at www.currencyhft.com
 
 ## Note:
 
-Must be on the RPI intranet when connecting to the server. If off campus wifi, see [How to setup an RPI VPN](http://dotcio.rpi.edu/services/network-remote-access/vpn-connection-and-installation)
+Must be on the RPI intranet when connecting to the server. If off campus, see [How to setup an RPI VPN](http://dotcio.rpi.edu/services/network-remote-access/vpn-connection-and-installation)
