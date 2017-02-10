@@ -2,7 +2,7 @@
 
 1. Open up terminal
 
-2. `ssh sdd@128.113.16.10`
+2. `ssh sdd@currencyhft.com`
 
 3. Enter the given password (see slack)
 
@@ -14,7 +14,7 @@
 
 2. Open PuTTY
 
-3. Enter `128.113.16.10` into Host Name field
+3. Enter `currencyhft.com` into Host Name field
 
 4. Login as: `sdd`
 
@@ -26,7 +26,7 @@
 
 2. Open Git Bash
 
-3. `ssh sdd@128.113.16.10`
+3. `ssh sdd@currencyhft.com`
 
 4. Enter the given password (see slack)
 
