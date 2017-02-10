@@ -2,6 +2,8 @@
 
 ## Quick Links
 
+Application live at www.currencyhft.com
+
 | Title | Description |
 | ----- | ----------- |
 | [Connect to Currency Server](Connect to Currency Server) | How to ssh into the server |
