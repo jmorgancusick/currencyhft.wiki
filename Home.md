@@ -1,8 +1,8 @@
 # Currency High-Frequency Trading Wiki
 
-## Quick Links
+<center>**Application live at www.currencyhft.com**</center>
 
-Application live at www.currencyhft.com
+## Quick Links
 
 | Title | Description |
 | ----- | ----------- |
