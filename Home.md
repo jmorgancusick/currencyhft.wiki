@@ -12,6 +12,7 @@
 | [Setup Local Server](Setup Local Server) | How to setup your own virtual machine with a local server copy |
 | [Update Server Repo](Update Server Repo) | How to pull git repo from server|
 | [Restart the Server](Restart the Server) | How to restart the server in the tmux session |
+| [Debug Server DNS](Debug Server DNS) | Notes for debugging internet trouble on server due to DNS |
 
 
 ## Note:
