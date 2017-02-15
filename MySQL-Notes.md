@@ -3,3 +3,9 @@
     `sudo apt-get install mysql-server`
 
 * [Create new user and grant permissions](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql)
+
+    `CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';`
+
+    `GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';`
+
+    `FLUSH PRIVILEGES;`
