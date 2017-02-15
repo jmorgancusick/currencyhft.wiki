@@ -20,6 +20,4 @@
 
     `sudo emacs -nw /etc/mysql/mysql.conf.d/mysqld.cnf`
 
-* [Restart MySQL Service](https://coolestguidesontheplanet.com/start-stop-mysql-from-the-command-line-terminal-osx-linux/)
-
-    `service mysql restart`
+* [Restart MySQL Service](https://dev.mysql.com/doc/refman/5.7/en/using-systemd.html)
