@@ -6,7 +6,9 @@ port forward is in rc.local
 
 iptables --table nat --list
 
-“C:/Program Files/Oracle/VirtualBox/VBoxManage modifyvm "VM name" --natdnshostresolver1 on
+Run this command on windows host machine (replace "VM name")
+
+    `“C:/Program Files/Oracle/VirtualBox/VBoxManage modifyvm "VM name" --natdnshostresolver1 on`
 
 
 
