@@ -12,7 +12,7 @@ To show firewall rules:
 
 Run this command on windows host machine (replace "VM name"):
 
-    `“C:/Program Files/Oracle/VirtualBox/VBoxManage modifyvm "VM name" --natdnshostresolver1 on`
+    “C:/Program Files/Oracle/VirtualBox/VBoxManage modifyvm "VM name" --natdnshostresolver1 on
 
 
 
