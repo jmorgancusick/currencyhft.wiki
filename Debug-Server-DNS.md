@@ -1,12 +1,16 @@
 debugging network problems for server
 
-http://askubuntu.com/questions/427600/persist-port-routing-from-80-to-8080
 
-port forward is in rc.local
 
-iptables --table nat --list
+port forward is in /etc/rc.local see [this ubuntu form question](http://askubuntu.com/questions/427600/persist-port-routing-from-80-to-8080) for reference.  A more secure way is listed in the question which we could explore. Command currently used is:
 
-Run this command on windows host machine (replace "VM name")
+    `sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 3000`
+
+To show firewall rules:
+
+    `iptables --table nat --list`
+
+Run this command on windows host machine (replace "VM name"):
 
     `“C:/Program Files/Oracle/VirtualBox/VBoxManage modifyvm "VM name" --natdnshostresolver1 on`
 
