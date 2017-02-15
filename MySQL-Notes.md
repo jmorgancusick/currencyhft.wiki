@@ -22,4 +22,8 @@
 
 * [Restart MySQL Service](https://dev.mysql.com/doc/refman/5.7/en/using-systemd.html)
 
+## Remote access from any IP address
+
 * May need [both local and remote users](http://stackoverflow.com/questions/10236000/allow-all-remote-connections-mysql) for remote access from any ip
+
+* [commenting out bind address and skip-networking DID NOT WORK](https://easyengine.io/tutorials/mysql/remote-access/)
