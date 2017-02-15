@@ -14,4 +14,4 @@
 
     `'newuser'@'%'`
 
-    **Note:** The ip address after the @ is the address **FROM WHICH** the MySQL connection is coming.
+    **Note:** The ip address after the @ is the address **FROM WHICH** the MySQL connection is coming. '%' functions as a wildcard.
