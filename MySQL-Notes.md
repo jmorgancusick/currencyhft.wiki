@@ -15,3 +15,11 @@
     `'newuser'@'%'`
 
     **Note:** The ip address after the @ is the address **FROM WHICH** the MySQL connection is coming. '%' functions as a wildcard.
+
+* [Bind MySQL to non-localhost address](http://stackoverflow.com/questions/1673530/error-2003-hy000-cant-connect-to-mysql-server-on-127-0-0-1-111)
+
+    `sudo emacs -nw /etc/mysql/mysql.conf.d/mysqld.cnf`
+
+* [Restart MySQL Service](https://coolestguidesontheplanet.com/start-stop-mysql-from-the-command-line-terminal-osx-linux/)
+
+    `service mysql restart`
