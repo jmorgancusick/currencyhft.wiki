@@ -9,3 +9,9 @@
     `GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';`
 
     `FLUSH PRIVILEGES;`
+
+* [Granting user access from any IP address](http://stackoverflow.com/questions/8348506/grant-remote-access-of-mysql-database-from-any-ip-address)
+
+    `'newuser'@'%'`
+
+    **Note:** The ip address after the @ is the address **FROM WHICH** the MySQL connection is coming.
