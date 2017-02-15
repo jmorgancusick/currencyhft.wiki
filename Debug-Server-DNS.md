@@ -8,7 +8,7 @@ port forward is in /etc/rc.local see [this ubuntu form question](http://askubunt
 
 To show firewall rules:
 
-    `iptables --table nat --list`
+    iptables --table nat --list
 
 Run this command on windows host machine (replace "VM name"):
 
