@@ -1,3 +1,12 @@
+## Connecting to remote MySQL DB
+
+`mysql -u sdd -p -h currencyhft.com`
+
+**Note:** use given password in slack
+
+
+## Other  Notes
+
 * [Install MySQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-14-04)
 
     `sudo apt-get install mysql-server`
@@ -22,7 +31,7 @@
 
 * [Restart MySQL Service](https://dev.mysql.com/doc/refman/5.7/en/using-systemd.html)
 
-## Remote access from any IP address
+## Debugging remote access from any IP address
 
 * May need [both local and remote users](http://stackoverflow.com/questions/10236000/allow-all-remote-connections-mysql) for remote access from any ip
 
