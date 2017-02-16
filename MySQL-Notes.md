@@ -27,3 +27,5 @@
 * May need [both local and remote users](http://stackoverflow.com/questions/10236000/allow-all-remote-connections-mysql) for remote access from any ip
 
 * [commenting out bind address and skip-networking DID NOT WORK](https://easyengine.io/tutorials/mysql/remote-access/)
+
+**Solution: Forgot to port forward virtualbox NAT. Don't require any iptables changes. Keep bind address as 0.0.0.0 and wildcard permissions as %**
