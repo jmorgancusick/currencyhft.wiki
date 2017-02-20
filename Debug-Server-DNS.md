@@ -10,10 +10,12 @@ To show firewall rules:
 
     iptables --table nat --list
 
+apache2 is running on port 80, but traffic from 80 gets redirected to 3000 where node is running
+
+## Solution
+
 Run this command on windows host machine (replace "VM name"):
 
     “C:/Program Files/Oracle/VirtualBox/VBoxManage modifyvm "VM name" --natdnshostresolver1 on
 
 
-
-apache2 is running on port 80, but traffic from 80 gets redirected to 3000 where node is running
