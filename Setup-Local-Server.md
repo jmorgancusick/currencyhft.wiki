@@ -32,7 +32,7 @@
 
    Gives access to full screen, shared clipboard, etc.
 
-10. Set up git ssh key
+10. [Set up git ssh key](Set up git ssh key)
 
    * Step 1: [Generate ssh key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
