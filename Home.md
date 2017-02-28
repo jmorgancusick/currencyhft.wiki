@@ -14,7 +14,7 @@
 | [Restart the Server](Restart the Server) | How to restart the server in the tmux session |
 | [Debug Server DNS](Debug Server DNS) | Notes for debugging internet trouble on server due to DNS |
 | [MySQL Notes](MySQL Notes) | Notes on installing MySQL |
-| [Write Node C++ Addons](Write Node CPP Addons) | Notes on linking node.js and c++ |
+| [Write Node C++ Addons](Write Node.js CPP Addons) | Notes on linking node.js and c++ |
 
 ## Note:
 
