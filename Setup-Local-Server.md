@@ -91,6 +91,19 @@ sudo apt-get install npm
 sudo ln -s /usr/bin/nodejs /usr/bin/node
     ~~~
 
+4. Install MySQL
+
+    * Run the command
+
+    `sudo apt-get install mysql-server`
+
+    * Use blank root password for all (about 3 enters in total)
+
+    * verify
+
+        `mysql -uroot`
+
+    * see [MySQL Page](MySQL Notes) for more info
 
 ## Setup Repo
 
