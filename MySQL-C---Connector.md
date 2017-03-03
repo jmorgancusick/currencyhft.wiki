@@ -47,6 +47,8 @@ sudo apt-get install libboost-all-dev
 sudo apt-get install libmysqlcppconn-dev
 ~~~
 
+**Don't forget credentials file!**
+
 
 `g++ -o a.out -I/usr/include -I/usr/include/cppconn main.cpp -lmysqlcppconn`
 
