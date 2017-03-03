@@ -1,4 +1,4 @@
-## Running Ubuntu VM
+## VirtualBox and Ubuntu VM
 
 1. Download [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
@@ -31,6 +31,11 @@
 9. Install VirtualBox [Ubuntu Guest Additions](https://virtualboxes.org/doc/installing-guest-additions-on-ubuntu/)
 
    Gives access to full screen, shared clipboard, etc.
+
+## Install Dependencies
+
+
+## Setup Repo
 
 10. [Setup git ssh key](Setup git ssh key)
 
