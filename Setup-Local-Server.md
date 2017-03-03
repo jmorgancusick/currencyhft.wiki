@@ -101,7 +101,7 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
     * verify
 
-        `mysql -uroot`
+        `sudo mysql -uroot`
 
     * see [MySQL Page](MySQL Notes) for more info
 
