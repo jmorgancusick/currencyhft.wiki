@@ -129,5 +129,16 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 10. [Setup git ssh key](Setup git ssh key)
 
 11. Pull repo from github
+    
+    ~~~
+cd ~/Documents
+mkdir sdd
+cd sdd
+git clone git@github.com:jmcusick/currencyhft.git
+cd currencyhft
+npm install
+cd src
+node-gyp configure build
+    ~~~
 
-   `git clone git@github.com:jmcusick/currencyhft.git [optional_local_directory_here]`
+12. Add credentials file (see slack)
