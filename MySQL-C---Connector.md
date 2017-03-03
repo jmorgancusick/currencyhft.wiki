@@ -15,29 +15,31 @@ sudo apt-get install libboost-all-dev
 
 # More Raw Notes
 
-install node
+## install node
 
 OPTION 2
 http://www.hostingadvice.com/how-to/install-nodejs-ubuntu-14-04/
 
+~~~
 sudo apt-get install nodejs
 sudo apt-get install npm
 sudo ln -s /usr/bin/nodejs /usr/bin/node
+~~~
 
 
 
-
-mysql c++ connector
+## mysql c++ connector
 
 https://dev.mysql.com/downloads/connector/cpp/
 
+~~~
 sudo mv ~/Downloads/mysql-connector-c++-1.1.8-linux-ubuntu16.10-x86-64bit/include/* /usr/include
 
 sudo mv ~/Downloads/mysql-connector-c++-1.1.8-linux-ubuntu16.10-x86-64bit/lib/* /usr/lib/
 
 sudo apt-get install libboost-all-dev
 sudo apt-get install  libmysqlcppconn-dev
-
+~~~
 
 
 g++ -o a.out -I/usr/include -I/usr/include/cppconn main.cpp -lmysqlcppconn
