@@ -59,9 +59,11 @@
 
 8. If prompted to "Please remove the installation medium, then press ENTER:" just press enter
 
-9. Install VirtualBox [Ubuntu Guest Additions](https://virtualboxes.org/doc/installing-guest-additions-on-ubuntu/)
+9. Install VirtualBox Guest Additions (full screen, shared clipboard, etc.). Once logged in, click "Devices" in the VirtualBox task bar then "Insert Guest Additions CD image..."
 
-   Gives access to full screen, shared clipboard, etc.
+    * click "Run", type in your VM's password then click "Authenticate"
+
+    * **NOTE:** If you do not see the "Insert Guest Additions CD image" option or this method does not work, follow this [alternative guide to install Ubuntu Guest Additions](https://virtualboxes.org/doc/installing-guest-additions-on-ubuntu/)
 
 ## Install Dependencies
 
