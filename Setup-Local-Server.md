@@ -141,11 +141,18 @@ git clone git@github.com:jmcusick/currencyhft.git
 
 ## Run the server
 
-1. install node modules and compile
+1. Install node modules and compile
 
     ~~~
 cd ~/Documents/sdd/currencyhft/node
 npm install
 cd src
 node-gyp configure build
+    ~~~
+
+2. Start the server
+
+    ~~~
+cd ~/Documents/sdd/currencyhft/node
+npm start
     ~~~
