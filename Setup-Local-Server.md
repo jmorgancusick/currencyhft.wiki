@@ -157,6 +157,12 @@ cd ~/Documents/sdd/currencyhft/node
 npm start
     ~~~
 
-3. Open Firefox, navigate to:
+3. Open Firefox (in the VM), navigate to:
 
     `127.0.0.1:3000`
+
+## Other additions
+
+* Port forwarding, use host browser to hit website
+
+* Vagrant or exported Virtualbox 
