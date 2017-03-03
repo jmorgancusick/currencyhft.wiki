@@ -34,9 +34,26 @@
 
     * Click Start
 
-7. Walk through rest of VirtualBox installation, select the downloaded Ubuntu 16.04 iso file
 
-8. Walk through ubuntu installation
+7. Walk through Ubuntu installation
+
+    * Select English and click "Install Ubuntu"
+
+    * Check "Download updates while installing Ubuntu" and click "Continue"
+
+    * Keep "Erase disk and install Ubuntu" checked (this will **NOT** delete your host operating system) and click "Install Now"
+
+    * Click "Continue" if asked to write changes to disk
+
+8. Continued Ubuntu Installation
+
+    * Select New York as region and click "Continue" (should be default)
+
+    * Select "English (US)" for keyboard layout and click "Continue" (should be default)
+
+    * Name your computer, give it a password and click "Continue"
+
+8. Wait...
 
 9. Install VirtualBox [Ubuntu Guest Additions](https://virtualboxes.org/doc/installing-guest-additions-on-ubuntu/)
 
