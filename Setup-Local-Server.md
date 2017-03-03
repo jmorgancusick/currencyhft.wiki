@@ -2,6 +2,8 @@
 
 1. Download [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
+    * Select the operating system that you are _currently_ running (your "host")
+
 2. Download [Ubuntu Desktop 16.04](https://www.ubuntu.com/download/desktop)
 
 3. Open VirtualBox
