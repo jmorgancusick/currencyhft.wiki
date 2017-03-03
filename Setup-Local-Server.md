@@ -63,6 +63,8 @@
 
     * click "Run", type in your VM's password then click "Authenticate"
 
+    * Press enter when finished
+
     * **NOTE:** If you do not see the "Insert Guest Additions CD image" option or this method does not work, follow this [alternative guide to install Ubuntu Guest Additions](https://virtualboxes.org/doc/installing-guest-additions-on-ubuntu/)
 
 ## Install Dependencies
