@@ -79,11 +79,11 @@
 
 1. Open terminal ("Search your computer" from the dock and type "terminal")
 
-2. Install git
+2. Install [git](https://git-scm.com/)
 
     `sudo apt-get install git`
 
-3. Install node
+3. Install [node.js](https://nodejs.org/en/)
 
     ~~~
 sudo apt-get install nodejs
@@ -91,7 +91,7 @@ sudo apt-get install npm
 sudo ln -s /usr/bin/nodejs /usr/bin/node
     ~~~
 
-4. Install MySQL
+4. Install [MySQL](https://www.mysql.com/)
 
     * Run the command
 
@@ -112,6 +112,17 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
         * **Note:** "exit" or Ctrl-D to exit MySQL prompt
 
     * see [MySQL Page](MySQL Notes) for more info
+
+5. Install C++ Connector (C++ MySQL Interface)
+
+    * Install the [c++ boost library](http://www.boost.org/)
+
+        `sudo apt-get install libboost-all-dev`
+
+    * Install [C++ Connector](https://dev.mysql.com/doc/connector-cpp/en/)
+
+        `sudo apt-get install libmysqlcppconn-dev`
+
 
 ## Setup Repo
 
