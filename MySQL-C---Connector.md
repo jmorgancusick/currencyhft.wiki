@@ -48,18 +48,18 @@ sudo apt-get install  libmysqlcppconn-dev
 ~~~
 
 
-g++ -o a.out -I/usr/include -I/usr/include/cppconn main.cpp -lmysqlcppconn
+`g++ -o a.out -I/usr/include -I/usr/include/cppconn main.cpp -lmysqlcppconn`
 
 
--std=c++11
+`-std=c++11`
 
 if more mysql connector problems build form source
 
 bug cant call setString
 
-g++ -o a.out -I/usr/include -I/usr/include/cppconn -std=c++11 apiTest.cpp -lmysqlcppconn
+`g++ -o a.out -I/usr/include -I/usr/include/cppconn -std=c++11 apiTest.cpp -lmysqlcppconn`
 
-node-gyp configure build
+`node-gyp configure build`
 
 maybe position of -l matterS?
 	
