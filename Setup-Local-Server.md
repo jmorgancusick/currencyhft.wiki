@@ -156,3 +156,7 @@ node-gyp configure build
 cd ~/Documents/sdd/currencyhft/node
 npm start
     ~~~
+
+3. Open Firefox, navigate to:
+
+    `127.0.0.1:3000`
