@@ -135,10 +135,17 @@ cd ~/Documents
 mkdir sdd
 cd sdd
 git clone git@github.com:jmcusick/currencyhft.git
-cd currencyhft
+    ~~~
+
+12. Add credentials file (see slack)
+
+## Run the server
+
+1. install node modules and compile
+
+    ~~~
+cd ~/Documents/sdd/currencyhft
 npm install
 cd src
 node-gyp configure build
     ~~~
-
-12. Add credentials file (see slack)
