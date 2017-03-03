@@ -103,6 +103,14 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
         `sudo mysql -uroot`
 
+        * **Note:** blank password
+
+        `mysql -u sdd -p -h currencyhft.com`
+
+        * **Note:** use given password in slack
+
+        * **Note:** "exit" or Ctrl-D to exit MySQL prompt
+
     * see [MySQL Page](MySQL Notes) for more info
 
 ## Setup Repo
