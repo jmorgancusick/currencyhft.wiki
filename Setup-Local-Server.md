@@ -59,11 +59,17 @@
 
 8. If prompted to "Please remove the installation medium, then press ENTER:" just press enter
 
-9. Install VirtualBox Guest Additions (full screen, shared clipboard, etc.). Once logged in, click "Devices" in the VirtualBox task bar then "Insert Guest Additions CD image..."
+9. Install VirtualBox Guest Additions (full screen, shared clipboard, etc.). Once logged in, click "Devices" in the VirtualBox toolar then "Insert Guest Additions CD image..."
 
     * click "Run", type in your VM's password then click "Authenticate"
 
     * Press enter when finished
+
+    * Enable bi-directional clipboard
+
+        * In toolbar: Devices -> Shared Clipboard -> Bidirectional
+
+    * Restart the VM (top right corner)
 
     * **NOTE:** If you do not see the "Insert Guest Additions CD image" option or this method does not work, follow this [alternative guide to install Ubuntu Guest Additions](https://virtualboxes.org/doc/installing-guest-additions-on-ubuntu/)
 
@@ -76,6 +82,15 @@
 2. Install git
 
     `sudo apt-get install git`
+
+3. Install node
+
+    ~~~
+sudo apt-get install nodejs
+sudo apt-get install npm
+sudo ln -s /usr/bin/nodejs /usr/bin/node
+    ~~~
+
 
 ## Setup Repo
 
