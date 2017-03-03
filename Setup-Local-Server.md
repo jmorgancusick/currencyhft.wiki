@@ -55,6 +55,10 @@
 
 8. Wait...
 
+8. Click "Restart Now"
+
+8. If prompted to "Please remove the installation medium, then press ENTER:" just press enter
+
 9. Install VirtualBox [Ubuntu Guest Additions](https://virtualboxes.org/doc/installing-guest-additions-on-ubuntu/)
 
    Gives access to full screen, shared clipboard, etc.
