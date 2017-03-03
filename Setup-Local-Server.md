@@ -67,8 +67,15 @@
 
     * **NOTE:** If you do not see the "Insert Guest Additions CD image" option or this method does not work, follow this [alternative guide to install Ubuntu Guest Additions](https://virtualboxes.org/doc/installing-guest-additions-on-ubuntu/)
 
-## Install Dependencies
+## Install Server Dependencies
 
+**Note:** password is Ubuntu VM password and type "y" then hit enter when prompted
+
+1. Open terminal ("Search your computer" from the dock and type "terminal")
+
+2. Install git
+
+    `sudo apt-get install git`
 
 ## Setup Repo
 
