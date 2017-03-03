@@ -6,6 +6,8 @@
 
 2. Download [Ubuntu Desktop 16.04](https://www.ubuntu.com/download/desktop)
 
+    * Select "Not now, take me to the download"
+
 3. Open VirtualBox
 
 4. Click New
