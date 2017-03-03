@@ -45,7 +45,7 @@
 
     * Click "Continue" if asked to write changes to disk
 
-8. Continued Ubuntu Installation
+8. More Ubuntu Installation
 
     * Select New York as region and click "Continue" (should be default)
 
