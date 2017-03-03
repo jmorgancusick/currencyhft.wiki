@@ -32,11 +32,17 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 https://dev.mysql.com/downloads/connector/cpp/
 
+### Manually: download the bianry then...
+
 ~~~
 sudo mv ~/Downloads/mysql-connector-c++-1.1.8-linux-ubuntu16.10-x86-64bit/include/* /usr/include
 
 sudo mv ~/Downloads/mysql-connector-c++-1.1.8-linux-ubuntu16.10-x86-64bit/lib/* /usr/lib/
+~~~
 
+### Option 2: (still need boost for manual)
+
+~~~
 sudo apt-get install libboost-all-dev
 sudo apt-get install  libmysqlcppconn-dev
 ~~~
