@@ -28,6 +28,12 @@
 
    * Select disk size (8 - 20 GB)
 
+7. Click Start
+
+7. Select the ubuntu-16.04.2-desktop-amd64.iso file you just downloaded
+
+    * Click Start
+
 7. Walk through rest of VirtualBox installation, select the downloaded Ubuntu 16.04 iso file
 
 8. Walk through ubuntu installation
