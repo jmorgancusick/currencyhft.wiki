@@ -26,7 +26,7 @@
 
    * Dynamically allocated
 
-   * Select disk size (8 - 20 GB)
+   * Select disk size (10 - 20 GB)
 
 7. Click Start
 
