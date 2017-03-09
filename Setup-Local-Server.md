@@ -166,3 +166,7 @@ npm start
 * Port forwarding, use host browser to hit website
 
 * Vagrant or exported Virtualbox 
+
+## Troubleshooting
+
+* [vboxclient the virtualbox kernel service is not running](http://askubuntu.com/questions/642991/virtualbox-ubuntu-14-04-vboxclient-the-virtualbox-kernel-service-is-not-runnin)
