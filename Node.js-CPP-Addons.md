@@ -18,7 +18,7 @@ NODE_MODULE(addon, init)
 
 ## Fetch C++ Arguments
 
-Objects are passed (both arguments and return) via the V8 JavaScript Engine. Arguments have to be explicitly retrieved and cast from the v8::FunctionCallbackInfo class to c++. 
+Objects are passed (both arguments and return) via the V8 JavaScript Engine. Arguments have to be explicitly retrieved and cast from the v8::FunctionCallbackInfo class to c++. The isolate variable is necessary. 
 
 ~~~
 void Exchange(const v8::FunctionCallbackInfo<v8::Value>& args) {
@@ -47,7 +47,7 @@ void Exchange(const v8::FunctionCallbackInfo<v8::Value>& args) {
 Again, objects have to be passed via the V8 JavaScript Engine. The below example shows how to explicitly cast a hashmap (unordered_map) into a JSON object for Node.js and the front-end. Return objects have to be constructed using the Local object.
 
 ~~~
-  void Exchange(const v8::FunctionCallbackInfo<v8::Value>& args) {
+void Exchange(const v8::FunctionCallbackInfo<v8::Value>& args) {
 
   // ...
 
