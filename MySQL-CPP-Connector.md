@@ -81,6 +81,13 @@ bool hasTable(string tableName){
 
 ## Retrieve Results
 
+Results are retrieved using the res variable (private variable).
+
+* res->next() returns the next row
+
+
+**Note: ** pstmt->getMoreResults() may be redundant, but it also may check for more MySQL pages. If a large result is sent from the MySQL server, I believe it may be paged, in which case pstmt would get the next page (or result set). In fact, this may not be a suffienct check for more results. The if test may also need to look at the update count. See [this](https://msdn.microsoft.com/en-us/library/aa285219(v=vs.60).aspx) for more details.
+
 ~~~
 unordered_map<string, double> *rows = new unordered_map<string, double>();
 
