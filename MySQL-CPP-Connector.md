@@ -109,18 +109,6 @@ for(;;){
 
 See setup local server] page.
 
-# Raw Notes
+## Troubleshooting
 
-
-`g++ -o a.out -I/usr/include -I/usr/include/cppconn main.cpp -lmysqlcppconn`
-
-
-`-std=c++11`
-
-if more mysql connector problems build form source
-
-`g++ -o a.out -I/usr/include -I/usr/include/cppconn -std=c++11 apiTest.cpp -lmysqlcppconn`
-
-
-maybe position of -l matterS?
-	
+* If MySQL Connector problems persist, try rebuilding from source. Rebuilding may also fix problems relating to std::__cxx11::basic_string (see Issues [20](https://github.com/jmcusick/currencyhft/issues/20) and [21](https://github.com/jmcusick/currencyhft/issues/21))
