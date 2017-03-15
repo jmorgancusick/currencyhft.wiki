@@ -111,7 +111,7 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
         * **Note:** "exit" or Ctrl-D to exit MySQL prompt
 
-    * see [MySQL Page](MySQL Notes) for more info
+    * see [MySQL Page](https://github.com/jmcusick/currencyhft/wiki/MySQL-Notes) for more info
 
 5. Install C++ Connector (C++ MySQL Interface)
 
@@ -126,7 +126,7 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 ## Setup Repo
 
-10. [Setup git ssh key](Setup git ssh key)
+10. [Setup git ssh key](https://github.com/jmcusick/currencyhft/wiki/Setup-Git-SSH-Key)
 
 11. Pull repo from github
     
