@@ -137,7 +137,7 @@ cd sdd
 git clone git@github.com:jmcusick/currencyhft.git
 ~~~
 
-12. **Add credentials file (see slack)**
+3. **Add credentials file (see slack)**
 
 ## Run the server
 
