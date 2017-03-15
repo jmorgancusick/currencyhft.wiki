@@ -2,26 +2,25 @@
 
 * Start
 
-`npm start` from ~/Documents/sdd/currencyhft directory
+  `npm start` from ~/Documents/sdd/currencyhft directory
 
 * Stop
 
-Ctrl-C
+  Ctrl-C
 
 # Git
 
 * Pull
 
-`git pull`
+      git pull
 
 * Push
 
-~~~
-git add .
-git commit -m "[Insert message here]"
-git push
-~~~
+      git add .
+      git commit -m "[Insert message here]"
+      git push
+
 
 * Change Branch
 
-`git checkout branchName`
+      git checkout branchName
