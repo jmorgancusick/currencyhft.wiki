@@ -3,8 +3,15 @@
 
 ### Application live at www.currencyhft.com
 
+## Development
 
-## Quick Links
+| Title | Description |
+| ----- | ----------- |
+| [Local Server Maintenance](https://github.com/jmcusick/currencyhft/wiki/Setup-Local-Server) | Install the Currency Server |
+| [DNS](https://github.com/jmcusick/currencyhft/wiki/Debug-Server-DNS) | Server DNS Problems |
+| [MySQL](https://github.com/jmcusick/currencyhft/wiki/MySQL-Notes) | Notes on MySQL |
+
+## Server Maintenance
 
 | Title | Description |
 | ----- | ----------- |
@@ -17,20 +24,9 @@
 
 | Title | Description |
 | ----- | ----------- |
-| [Install](https://github.com/jmcusick/currencyhft/wiki/Setup-Local-Server) | Install the Currency Server |
-| [DNS](https://github.com/jmcusick/currencyhft/wiki/Debug-Server-DNS) | Server DNS Problems |
+| [Install](https://github.com/jmcusick/currencyhft/wiki/Setup-Local-Server) | Install the currency server |
+| [DNS](https://github.com/jmcusick/currencyhft/wiki/Debug-Server-DNS) | Server DNS problems |
 | [MySQL](https://github.com/jmcusick/currencyhft/wiki/MySQL-Notes) | Notes on MySQL |
-
-
-| Title | Description |
-| ----- | ----------- |
-| [Connect to Currency Server](Connect to Currency Server) | How to ssh into the server |
-| [Setup Local Server](Setup Local Server) | How to setup your own virtual machine with a local server copy |
-| [Update Server Repo](Update Server Repo) | How to pull git repo from server|
-| [Restart the Server](Restart the Server) | How to restart the server in the tmux session |
-| [Debug Server DNS](Debug Server DNS) | Notes for debugging internet trouble on server due to DNS |
-| [MySQL Notes](MySQL Notes) | Notes on installing MySQL |
-| [Write Node C++ Addons](Write Node.js CPP Addons) | Notes on linking node.js and c++ |
 
 ## Note:
 
