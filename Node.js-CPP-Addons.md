@@ -6,7 +6,13 @@ Node.js and C++ are connected via a Node.js C++ addon.
 C++ is called from the Node.js server.
 
 ~~~
-const addon = require('./src/build/Release/addon');  // include the compiled c++ binary
+// include the compiled c++ binary
+const addon = require('./src/build/Release/addon'); 
+
+// ...
+
+// directly call a method in the c++ binary
+ret = addon.table(tableName);
 ~~~
 
 ## Fetch C++ Arguments
