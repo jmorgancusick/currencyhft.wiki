@@ -11,11 +11,15 @@ Server file is [app.js](https://github.com/jmcusick/currencyhft/blob/master/node
 
 # C++ Algorithms
 
+C++ file is [query.cpp](https://github.com/jmcusick/currencyhft/blob/master/node/src/query.cpp).
+
 ## Node.js C++ Addon
 
 See wiki [here](https://github.com/jmcusick/currencyhft/wiki/Node.js-CPP-Addons).
 
 # MySQL Database
+
+Database API file is [api.h](https://github.com/jmcusick/currencyhft/blob/master/node/src/sql/api.h).
 
 ## MySQL Connector/C++
 
