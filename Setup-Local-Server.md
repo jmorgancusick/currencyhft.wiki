@@ -170,3 +170,16 @@ npm start
 ## Troubleshooting
 
 * [vboxclient the virtualbox kernel service is not running](http://askubuntu.com/questions/642991/virtualbox-ubuntu-14-04-vboxclient-the-virtualbox-kernel-service-is-not-runnin)
+
+* Alternate MySQL Connect/C++ Download
+
+    1. Download the boost library
+           
+           sudo apt-get install libboost-all-dev
+
+    2. Manually download the binary [here](https://dev.mysql.com/downloads/connector/cpp/)
+
+    3. Manually copy files into correct directory
+
+           sudo mv ~/Downloads/mysql-connector-c++-1.1.8-linux-ubuntu16.10-x86-64bit/include/* /usr/include
+           sudo mv ~/Downloads/mysql-connector-c++-1.1.8-linux-ubuntu16.10-x86-64bit/lib/* /usr/lib/
