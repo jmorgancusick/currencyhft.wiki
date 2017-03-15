@@ -130,12 +130,12 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 11. Pull repo from github
     
-    ~~~
+~~~
 cd ~/Documents
 mkdir sdd
 cd sdd
 git clone git@github.com:jmcusick/currencyhft.git
-    ~~~
+~~~
 
 12. **Add credentials file (see slack)**
 
@@ -143,19 +143,19 @@ git clone git@github.com:jmcusick/currencyhft.git
 
 1. Install node modules and compile
 
-    ~~~
+~~~
 cd ~/Documents/sdd/currencyhft/node
 npm install
 cd src
 node-gyp configure build
-    ~~~
+~~~
 
 2. Start the server
 
-    ~~~
+~~~
 cd ~/Documents/sdd/currencyhft/node
 npm start
-    ~~~
+~~~
 
 3. Open Firefox (in the VM), navigate to:
 
