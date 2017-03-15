@@ -126,7 +126,7 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 ## Setup Repo
 
-10. [Setup git ssh key](https://github.com/jmcusick/currencyhft/wiki/Setup-Git-SSH-Key)
+1. [Setup git ssh key](https://github.com/jmcusick/currencyhft/wiki/Setup-Git-SSH-Key)
 
 11. Pull repo from github
     
