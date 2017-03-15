@@ -7,7 +7,7 @@
 
 | Title | Description |
 | ----- | ----------- |
-| [Local Server Maintenance]() | Frequent commands for local servers |
+| [Local Server Maintenance](https://github.com/jmcusick/currencyhft/wiki/Local-Server-Maintenance) | Frequent commands for local servers |
 | [Front-End](https://github.com/jmcusick/currencyhft/wiki/Front-End-Documentation) | Front-end documentation |
 | [Back-End](https://github.com/jmcusick/currencyhft/wiki/Back-End-Documentation) | Back-end documentation |
 
