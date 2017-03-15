@@ -108,7 +108,7 @@ ret = addon.exchange(exchangeID);
 
 ## Troubleshooting Notes:
 
-* Carefully check your namespaces. The namespaces used in this demo are:
+* Carefully check your c++ namespaces. The namespaces used in this wiki are:
 
 ~~~
 namespace demo {
