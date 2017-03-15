@@ -46,7 +46,7 @@ void Exchange(const v8::FunctionCallbackInfo<v8::Value>& args) {
 
 Again, objects have to be passed via the V8 JavaScript Engine. The below example shows how to explicitly cast a hashmap (unordered_map) into a JSON object for Node.js and the front-end. Return objects have to be constructed using the Local object.
 
-```cpp
+~~~
 void Exchange(const v8::FunctionCallbackInfo<v8::Value>& args) {
 
   // ...
@@ -79,7 +79,7 @@ void Exchange(const v8::FunctionCallbackInfo<v8::Value>& args) {
   args.GetReturnValue().Set(result);
 
 }
-```
+~~~
 
 ## Compile
 
@@ -110,7 +110,7 @@ ret = addon.exchange(exchangeID);
 
 * Carefully check your namespaces. The namespaces used in this demo are:
 
-```cpp
+~~~
 namespace demo {
 
 using v8::FunctionCallbackInfo;
@@ -127,4 +127,4 @@ using namespace std;
   // ...
 
 }
-```
+~~~
