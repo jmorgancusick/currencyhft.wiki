@@ -15,10 +15,10 @@
 
 | Title | Description |
 | ----- | ----------- |
-| [Connect to Currency Server](https://github.com/jmcusick/currencyhft/wiki/Connect-to-Currency-Server) | How to ssh into the server |
-| [Restart the Currency Server](https://github.com/jmcusick/currencyhft/wiki/Restart-the-Server) | How to setup your own virtual machine with a local server copy |
-| [Update Server Repo](https://github.com/jmcusick/currencyhft/wiki/Update-Server-Repo) | How to restart (or start) the server|
-| [Connect to Remote MySQL DB](https://github.com/jmcusick/currencyhft/wiki/Access-MySQL-Remote-Database) | How to connect to the currency database |
+| [Connect to Currency Server](https://github.com/jmcusick/currencyhft/wiki/Connect-to-Currency-Server) | SSH into the server |
+| [Restart the Currency Server](https://github.com/jmcusick/currencyhft/wiki/Restart-the-Server) | Restart (or start) the server |
+| [Update Server Repo](https://github.com/jmcusick/currencyhft/wiki/Update-Server-Repo) | Update the server version |
+| [Connect to Remote MySQL DB](https://github.com/jmcusick/currencyhft/wiki/Access-MySQL-Remote-Database) | Connect to the currency database |
 
 ## Server Installation & Troubleshooting
 
