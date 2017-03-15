@@ -112,11 +112,6 @@ See setup local server] page.
 # Raw Notes
 
 
-[example code](https://dev.mysql.com/doc/connector-cpp/en/connector-cpp-tutorials-background.html)
-
-
-
-
 `g++ -o a.out -I/usr/include -I/usr/include/cppconn main.cpp -lmysqlcppconn`
 
 
