@@ -91,9 +91,9 @@ Configuration can be found in the [bindigy.gpy](https://github.com/jmcusick/curr
 
 `node-gyp configure build`
 
-For testing purposes, one can compile without node-gyp using the below command. **Do not do this** if you want to test with the Node.js server. A new small test JavaScript file can be created alongside this compilation to test files in a separate environment. 
+For testing purposes, one can compile without node-gyp using the below command. **Do not do this** if you want to test with the Node.js server. A new small test JavaScript file can be created alongside this compilation to test files in a separate environment. **WARNING:** this command may be outdated.
 
-`g++ -o a.out -I/usr/include -I/usr/include/cppconn main.cpp -lmysqlcppconn`
+`g++ -o a.out -std=c++11 -I/usr/include -I/usr/include/cppconn main.cpp -lmysqlcppconn`
 
 
 ## Call C++ from Node.js
