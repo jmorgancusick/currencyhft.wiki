@@ -4,6 +4,8 @@ The database API file is called [api.h](https://github.com/jmcusick/currencyhft/
 
 This wiki page will dissect the C++ and MySQL connection. The two are binded by Oracle's [MySQL Connector/C++](https://dev.mysql.com/doc/connector-cpp/en/).
 
+Some additional example code can be found [here](https://dev.mysql.com/doc/connector-cpp/en/connector-cpp-tutorials-background.html).
+
 ## Include MySQL Connector/C++
 
 ~~~
