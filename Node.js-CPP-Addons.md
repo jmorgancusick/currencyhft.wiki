@@ -3,7 +3,7 @@ Node.js and C++ are connected via a Node.js C++ addon.
 
 ## Call C++
 
-C++ is called from the Node.js server.
+C++ is called from the [Node.js server](https://github.com/jmcusick/currencyhft/blob/master/node/app.js).
 
 ~~~
 // first include the compiled c++ binary
