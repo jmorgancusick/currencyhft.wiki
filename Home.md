@@ -7,9 +7,9 @@
 
 | Title | Description |
 | ----- | ----------- |
-| [Local Server Maintenance](https://github.com/jmcusick/currencyhft/wiki/Setup-Local-Server) | Install the Currency Server |
-| [DNS](https://github.com/jmcusick/currencyhft/wiki/Debug-Server-DNS) | Server DNS Problems |
-| [MySQL](https://github.com/jmcusick/currencyhft/wiki/MySQL-Notes) | Notes on MySQL |
+| [Local Server Maintenance]() | Frequent Commands for Local Servers |
+| [Front-end]() | Front-end Documentation |
+| [Back-end]() | Back-end Documentation |
 
 ## Server Maintenance
 
