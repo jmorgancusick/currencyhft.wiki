@@ -7,7 +7,7 @@ Server file is [app.js](https://github.com/jmcusick/currencyhft/blob/master/node
 | Title | Description |
 | ----- | ----------- |
 | /exchange/:id |  Returns a single row from the stock table with matching id |
-| /table/:tableName | Returns every row in tableName; must be id, value pair |
+| /table/:tableName | Returns every row in tableName; must be (id, value) pair |
 
 # C++ Algorithms
 
