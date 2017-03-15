@@ -3,6 +3,12 @@ Node.js and C++ are connected via a Node.js C++ addon.
 
 ## Call C++
 
+C++ is called from the Node.js server.
+
+~~~
+const addon = require('./src/build/Release/addon');  # include the compiled c++ binary
+~~~
+
 ## Fetch C++ Arguments
 
 ## Prepare C++ Return Objects
