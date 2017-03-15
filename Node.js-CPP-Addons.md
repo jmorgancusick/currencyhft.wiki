@@ -110,7 +110,7 @@ const addon = require('./src/build/Release/addon');
 ret = addon.exchange(exchangeID);
 ~~~
 
-## Troubleshooting Notes:
+## Troubleshooting:
 
 * Carefully check your c++ namespaces. The namespaces used in this wiki are:
 
