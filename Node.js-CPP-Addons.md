@@ -1,4 +1,4 @@
-Node.js and C++ are connected via a Node.js C++ addon. [Query.cpp](https://github.com/jmcusick/currencyhft/blob/master/node/src/query.cpp) can serve as a good reference, showing how the connection is done on this server. See [here](https://nodejs.org/api/addons.html) for Node.js C/C++ Addon documentation and hello world examples.
+Node.js and C++ are connected via a Node.js C++ addon. [Query.cpp](https://github.com/jmcusick/currencyhft/blob/master/node/src/query.cpp) serves as a good reference, showing how the connection is done on this server. See [here](https://nodejs.org/api/addons.html) for Node.js C/C++ Addon documentation and hello world examples.
 
 
 ## Expose C++ functions to Node.js
