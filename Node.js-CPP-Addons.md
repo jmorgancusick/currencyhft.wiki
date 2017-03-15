@@ -26,4 +26,8 @@ ret = addon.table(tableName);
 
 ## Compile
 
+Configuration can be found in the [bindigy.gpy](https://github.com/jmcusick/currencyhft/blob/master/node/src/binding.gyp) file.
+
 `node-gyp configure build`
+
+Run this command from ~/Documents/sdd/currencyhft/node/src
