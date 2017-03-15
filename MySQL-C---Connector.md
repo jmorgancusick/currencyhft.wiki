@@ -1,3 +1,8 @@
+
+
+
+# Raw Notes
+
 ## Some Raw Notes for now, will clean up later
 
 mysql connector
@@ -11,9 +16,6 @@ sudo mv ~/Downloads/mysql-connector-c++-1.1.8-linux-ubuntu16.10-x86-64bit/lib/* 
 sudo apt-get install libboost-all-dev
 
 [example code](https://dev.mysql.com/doc/connector-cpp/en/connector-cpp-tutorials-background.html)
-
-
-# More Raw Notes
 
 ## install node
 
