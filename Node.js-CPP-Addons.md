@@ -87,9 +87,13 @@ void Exchange(const v8::FunctionCallbackInfo<v8::Value>& args) {
 
 Configuration can be found in the [bindigy.gpy](https://github.com/jmcusick/currencyhft/blob/master/node/src/binding.gyp) file. The sources array must be editing to compile additional source files.
 
-Run the following command from ~/Documents/sdd/currencyhft/node/src directory:
+**Run the following command from ~/Documents/sdd/currencyhft/node/src directory:**
 
 `node-gyp configure build`
+
+For testing purposes, one can compile without node-gyp using the below command. **Do not do this** if you want to test with the Node.js server. A new small test JavaScript file can be created alongside this compilation to test files in a separate environment. 
+
+`g++ -o a.out -I/usr/include -I/usr/include/cppconn main.cpp -lmysqlcppconn`
 
 
 ## Call C++ from Node.js
