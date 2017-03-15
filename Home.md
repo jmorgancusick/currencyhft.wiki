@@ -13,6 +13,14 @@
 | [Update Server Repo](https://github.com/jmcusick/currencyhft/wiki/Update-Server-Repo) | How to restart (or start) the server|
 | [Connect to Remote MySQL DB](https://github.com/jmcusick/currencyhft/wiki/Access-MySQL-Remote-Database) | How to connect to the currency database |
 
+## Server Installation & Troubleshooting
+
+| Title | Description |
+| ----- | ----------- |
+| [Install](https://github.com/jmcusick/currencyhft/wiki/Setup-Local-Server) | Install the Currency Server |
+| [DNS](https://github.com/jmcusick/currencyhft/wiki/Debug-Server-DNS) | Server DNS Problems |
+| [MySQL](https://github.com/jmcusick/currencyhft/wiki/MySQL-Notes) | Notes on MySQL |
+
 
 | Title | Description |
 | ----- | ----------- |
