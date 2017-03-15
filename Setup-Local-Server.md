@@ -85,11 +85,11 @@
 
 3. Install [node.js](https://nodejs.org/en/)
 
-    ~~~
+~~~
 sudo apt-get install nodejs
 sudo apt-get install npm
 sudo ln -s /usr/bin/nodejs /usr/bin/node
-    ~~~
+~~~
 
 4. Install [MySQL](https://www.mysql.com/)
 
