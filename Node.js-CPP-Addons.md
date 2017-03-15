@@ -103,7 +103,7 @@ const addon = require('./src/build/Release/addon');
 // ...
 
 // directly call a method in the c++ binary
-ret = addon.table(tableName);
+ret = addon.exchange(exchangeID);
 ~~~
 
 ## Troubleshooting Notes:
