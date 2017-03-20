@@ -123,6 +123,9 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
         `sudo apt-get install libmysqlcppconn-dev`
 
+6. Install Python Libraries
+
+`sudo pip install python-dateutil --upgrade`
 
 ## Setup Repo
 
