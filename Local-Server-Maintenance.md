@@ -2,7 +2,7 @@
 
 * Start
 
-  `npm start` from ~/Documents/sdd/currencyhft directory
+  `npm start` from ~/Documents/sdd/currencyhft/node directory
 
 * Stop
 
