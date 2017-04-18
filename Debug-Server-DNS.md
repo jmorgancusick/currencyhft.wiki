@@ -12,10 +12,14 @@ To show firewall rules:
 
 apache2 is running on port 80, but traffic from 80 gets redirected to 3000 where node is running
 
-## Localhost IP Tables
+## IP Tables / Localhost IP Tables
 
 Check out this [solution](https://serverfault.com/questions/211536/iptables-port-redirect-not-working-for-localhost)
 
+~~~
+iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 8080
+iptables -t nat -I OUTPUT -p tcp -o lo --dport 80 -j REDIRECT --to-ports 8080
+~~~
 
 ## Solution
 
