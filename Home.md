@@ -25,7 +25,7 @@
 | Title | Description |
 | ----- | ----------- |
 | [Install](https://github.com/jmcusick/currencyhft/wiki/Setup-Local-Server) | Install the currency server |
-| [DNS](https://github.com/jmcusick/currencyhft/wiki/Debug-Server-DNS) | Server DNS problems |
+| [DNS & Routing](https://github.com/jmcusick/currencyhft/wiki/Debug-Server-DNS-and-Routing) | Server DNS and Routing problems |
 | [MySQL](https://github.com/jmcusick/currencyhft/wiki/MySQL-Notes) | Notes on MySQL |
 
 ## Note:
