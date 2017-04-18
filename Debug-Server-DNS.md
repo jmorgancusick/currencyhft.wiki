@@ -1,4 +1,4 @@
-##Debugging network problems for server
+## Debugging network problems for server
 
 
 
@@ -11,6 +11,11 @@ To show firewall rules:
     iptables --table nat --list
 
 apache2 is running on port 80, but traffic from 80 gets redirected to 3000 where node is running
+
+## Localhost IP Tables
+
+Check out this [solution](https://serverfault.com/questions/211536/iptables-port-redirect-not-working-for-localhost)
+
 
 ## Solution
 
