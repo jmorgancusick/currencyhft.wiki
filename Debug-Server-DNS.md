@@ -21,6 +21,8 @@ iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 8080
 iptables -t nat -I OUTPUT -p tcp -o lo --dport 80 -j REDIRECT --to-ports 8080
 ~~~
 
+[Delete an IP Table]()
+
 ## Solution
 
 Run this command on windows host machine (replace "VM name"):
