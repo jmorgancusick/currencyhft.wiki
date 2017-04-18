@@ -21,7 +21,7 @@ iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 8080
 iptables -t nat -I OUTPUT -p tcp -o lo --dport 80 -j REDIRECT --to-ports 8080
 ~~~
 
-[Delete an IP Table]()
+[Delete an IP Table](http://stackoverflow.com/questions/10197405/how-can-i-remove-specific-rules-from-iptables)
 
 ## Solution
 
