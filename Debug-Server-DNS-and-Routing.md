@@ -21,9 +21,9 @@ iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 8080
 iptables -t nat -I OUTPUT -p tcp -o lo --dport 80 -j REDIRECT --to-ports 8080
 ~~~
 
-[Delete an IP Table](http://stackoverflow.com/questions/10197405/how-can-i-remove-specific-rules-from-iptables)
+[Delete an IP Table](http://stackoverflow.com/questions/10197405/how-can-i-remove-specific-rules-from-iptables) (doesn't work for commands stored in etc/rc.local).
 
-These commands are stored in `/etc/rc.local` because **iptables clear on restart**
+The above commands are stored in `/etc/rc.local` because **iptables clear on restart**
 
 http://stackoverflow.com/questions/9683357/ubuntu-run-command-on-start-up-with-sudo
 
