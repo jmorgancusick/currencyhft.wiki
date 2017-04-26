@@ -127,6 +127,12 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 `sudo pip install python-dateutil --upgrade`
 
+`sudo pip install schedule`
+
+`sudo apt-get install python-lxml`
+
+`sudo pip install requests`
+
 ## Setup Repo
 
 1. [Setup git ssh key](https://github.com/jmcusick/currencyhft/wiki/Setup-Git-SSH-Key)
