@@ -41,4 +41,4 @@
 
 ## Solution: 
 
-Forgot to port forward virtualbox NAT. Don't require any iptables changes. Keep bind address as 0.0.0.0 and wildcard permissions as %
+Forgot to port forward virtualbox NAT for MySQL (port 3306). Don't require any iptables changes. Keep bind address as 0.0.0.0 and wildcard permissions as %
