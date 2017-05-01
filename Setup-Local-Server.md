@@ -125,13 +125,17 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 6. Install Python Libraries
 
-`sudo pip install python-dateutil --upgrade`
+    `sudo pip install python-dateutil --upgrade`
 
-`sudo pip install schedule`
+    `sudo pip install schedule`
 
-`sudo apt-get install python-lxml`
+    `sudo apt-get install python-lxml`
 
-`sudo pip install requests`
+    `sudo pip install requests`
+
+7. MySQL Intall (Only for local SQL testing or main server install)
+
+    See [Installation and Other Notes](https://github.com/jmcusick/currencyhft/wiki/MySQL-Notes)
 
 ## Setup Repo
 
