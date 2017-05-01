@@ -154,7 +154,7 @@ git clone git@github.com:jmcusick/currencyhft.git
 
 ## Run the server
 
-1. Install node modules and compile
+1. Install back-end node modules and compile
 
 ~~~
 cd ~/Documents/sdd/currencyhft/node
@@ -163,11 +163,25 @@ cd src
 node-gyp configure build
 ~~~
 
-2. Start the server
+2. Start the data server
 
 ~~~
 cd ~/Documents/sdd/currencyhft/node
 npm start
+~~~
+
+2. Install front-end node modules (in a separate window)
+
+~~~
+cd ~/Documents/sdd/currencyhft/frontend
+npm install
+~~~
+
+2. Start front-end server
+
+~~~
+cd ~/Documents/sdd/currencyhft/frontend
+npm run dev
 ~~~
 
 3. Open Firefox (in the VM), navigate to:
