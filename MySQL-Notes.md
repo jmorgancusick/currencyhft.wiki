@@ -5,7 +5,7 @@
 **Note:** use given password in slack
 
 
-## Other  Notes
+## Installation and Other  Notes
 
 * [Install MySQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-14-04)
 
