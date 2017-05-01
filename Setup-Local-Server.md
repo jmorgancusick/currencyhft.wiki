@@ -133,7 +133,7 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
     `sudo pip install requests`
 
-7. MySQL Intall (Only for local SQL testing or main server install)
+7. MySQL Install (Only for local SQL testing or main server install)
 
     See [Installation and Other Notes](https://github.com/jmcusick/currencyhft/wiki/MySQL-Notes)
 
