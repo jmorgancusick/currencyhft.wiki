@@ -32,6 +32,7 @@
 * [Restart MySQL Service](https://dev.mysql.com/doc/refman/5.7/en/using-systemd.html)
 
     `sudo systemctl stop mysql`
+
     `sudo systemctl start mysql`
 
 * [Complete MySQL Uninstall](http://askubuntu.com/a/172516)
